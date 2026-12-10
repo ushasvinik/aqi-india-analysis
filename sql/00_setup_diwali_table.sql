@@ -1,0 +1,4 @@
+CREATE TABLE diwali (Year INT, diwali_date DATE);
+INSERT INTO diwali VALUES
+  (2015, '2015-11-11'), (2016, '2016-10-30'), (2017, '2017-10-19'),
+  (2018, '2018-11-07'), (2019, '2019-10-27');
